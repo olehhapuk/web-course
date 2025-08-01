@@ -1,34 +1,25 @@
-span {
-  height: 20px;
+.box {
   width: 100px;
-  margin-left: 10px;
-  margin-top: 100px;
-  padding-left: 10px;
-  padding-top: 100px;
-  display: inline-block;
+  height: 100px;
+  background-color: palevioletred;
+  border: 1px solid black;
 }
 
-input {
-  height: 20px;
-  width: 300px;
-  /* margin-left: 16px;
-  margin-right: 16px; */
-
-  margin: 0 16px;
-
-  /* margin: [all] */
-  /* margin: 10px; */
-
-  /* margin: [vertical horizontal] */
-  /* margin: 12px 16px; */
-
-  /* margin: [top horizontal bottom] */
-  /* margin: 10px 20px 5px; */
-
-  /* margin: [top right bottom left] */
-  /* margin: 1px 2px 3px 4px; */
+/* .box1 {
+  margin-bottom: 150px;
 }
+
+.box2 {
+  margin-top: 150px;
+} */
 
 .container {
-  background-color: rgb(177, 177, 177);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 500px;
+}
+
+.box1 {
+  height: 50px;
 }
