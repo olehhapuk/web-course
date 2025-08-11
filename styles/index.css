@@ -180,3 +180,53 @@ button {
 }
 
 /* /Hero */
+
+/* Features */
+
+.features {
+  background-color: #fff;
+  padding: 54px 0 130px;
+}
+
+.features__container {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.features__info {
+  max-width: 428px;
+}
+
+.features__title {
+  font-weight: 500;
+  font-size: 35px;
+  line-height: 50px;
+  color: #0b132a;
+  margin-bottom: 20px;
+}
+
+.features__desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  margin-bottom: 20px;
+}
+
+.features__list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.features__item {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* /Features */
