@@ -499,3 +499,45 @@ button {
 }
 
 /* /Reviews */
+
+/* Footer */
+
+.footer {
+  height: 500px;
+  background-color: #f8f8f8;
+}
+
+.footer__container {
+  position: relative;
+}
+
+.subscription {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 60px 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.1);
+
+  position: absolute;
+  left: 0;
+  top: -124px;
+  right: 0;
+}
+
+.subscription__title {
+  font-weight: 500;
+  font-size: 35px;
+  line-height: 45px;
+  color: #0b132a;
+  margin-bottom: 8px;
+  max-width: 370px;
+}
+
+.subscription__text {
+  font-size: 16px;
+  line-height: 30px;
+}
+
+/* /Footer */
