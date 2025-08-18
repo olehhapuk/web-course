@@ -347,3 +347,27 @@ button {
 }
 
 /* /Plans */
+
+/* Network */
+
+.network {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.network__desc {
+  margin-bottom: 150px;
+}
+
+.network__map {
+  display: block;
+  margin: 0 auto;
+}
+
+.network__partners {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+/* /Network */
