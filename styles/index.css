@@ -540,4 +540,62 @@ button {
   line-height: 30px;
 }
 
+.footer__main {
+  padding-top: calc(124px + 64px);
+
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.footer__logo {
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.footer__desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  margin-bottom: 30px;
+  max-width: 340px;
+}
+
+.footer__socials {
+  display: flex;
+  align-items: center;
+}
+
+.footer__social-link {
+  display: block;
+}
+
+.footer__legal {
+  font-size: 16px;
+  line-height: 30px;
+  color: #afb5c0;
+}
+
+.footer-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-group__title {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 30px;
+  color: #0b132a;
+  margin-bottom: 20px;
+}
+
+.footer-group__link {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 30px;
+  color: #4f5665;
+  text-decoration: none;
+}
+
 /* /Footer */
