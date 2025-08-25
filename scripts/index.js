@@ -3,7 +3,7 @@ const swiper = new Swiper('.swiper', {
   direction: 'horizontal',
   loop: false,
   centeredSlides: true,
-  slidesPerView: 3,
+  slidesPerView: 1,
   spaceBetween: 50,
 
   // If we need pagination
@@ -15,5 +15,13 @@ const swiper = new Swiper('.swiper', {
   navigation: {
     nextEl: '.swiper-button-next',
     prevEl: '.swiper-button-prev',
+  },
+  breakpoints: {
+    640: {
+      slidesPerView: 2,
+    },
+    1080: {
+      slidesPerView: 3,
+    },
   },
 });

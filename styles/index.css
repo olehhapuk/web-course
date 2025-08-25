@@ -227,10 +227,33 @@ button {
   margin-bottom: 4px;
 }
 
-.stat-item__label {
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 30px;
+.hero__img {
+  max-width: 50%;
+}
+
+@media (max-width: 1080px) {
+  .hero__info {
+    min-width: 50%;
+  }
+
+  .stat-item {
+    padding: 16px 64px;
+  }
+}
+
+@media (max-width: 890px) {
+  .hero__img {
+    display: none;
+  }
+
+  .hero__stats {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat-item {
+    border-right: none;
+  }
 }
 
 /* /Hero */
@@ -281,6 +304,24 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+@media (max-width: 1080px) {
+  .features__img {
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 890px) {
+  .features__container {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .features__img {
+    max-width: 100%;
+  }
 }
 
 /* /Features */
@@ -364,6 +405,20 @@ button {
   border-radius: 44px;
 }
 
+@media (max-width: 1080px) {
+  .plan-item {
+    padding: 50px 40px 30px;
+  }
+}
+
+@media (max-width: 890px) {
+  .plans__list {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+}
+
 /* /Plans */
 
 /* Network */
@@ -380,12 +435,15 @@ button {
 .network__map {
   display: block;
   margin: 0 auto;
+  width: 100%;
 }
 
 .network__partners {
   display: flex;
   align-items: center;
   gap: 36px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 /* /Network */
@@ -557,6 +615,18 @@ button {
 @media (max-width: 640px) {
   .subscription {
     padding: 30px 34px;
+  }
+}
+
+@media (max-width: 639px) {
+  .reviews__slider {
+    padding: 0 12px;
+  }
+
+  .reviews__slider-container {
+    flex-direction: column;
+    gap: 16px;
+    align-items: start;
   }
 }
 
