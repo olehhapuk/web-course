@@ -56,16 +56,17 @@ body {
 .form-control {
   position: relative;
   display: inline-flex;
+  color: palevioletred;
 }
 
 .form-icon {
   position: absolute;
   width: 16px;
   height: 16px;
-  left: 50%;
+  left: 0;
   top: 50%;
   /* transform: translateY(-50%) translateX(-50%); */
-  transform: translate(-50%, -50%);
+  transform: translate(50%, -50%);
   pointer-events: none;
 }
 
